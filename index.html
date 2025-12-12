@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="iso-8859-1">
+    <meta name="description" content="Modelo de caja">
+    <meta name="keywords" content="HTML5, CSS3, JavaScript">
+    <title>Modelo de caja</title>
+    <link rel="stylesheet" href="src/css/index.css">
+</head>
+<body>
+    <div id="menu-sentinel"></div>
+    <nav id="menu">
+            <ul>
+                <li onclick="scrollToPosition(0)">Inicio</li>
+                <li onclick="scrollToPosition(145)">¿Qué es una hoja estilo cascada?</li>
+                <li onclick="scrollToPosition(865)">¿Qué es una regla de estilo?</li>
+                <li onclick="scrollToPosition(1455)">¿Qué es un selector?</li>
+                <li onclick="scrollToPosition(2160)">¿Qué tipos de selectores hay?</li>
+                <li onclick="scrollToPosition(2815)">Propiedades y valores de las reglas de estilo (CSS)</li>
+            </ul>
+    </nav>
+    <div id="group">
+        <header class="cabecera">
+            <h1 id="title">Estilo cascada (CSS)</h1>
+        </header>
+        <section>
+            <article>
+                <header>
+                    <hgroup>
+                        <h1>¿Qué es una hoja de estilo cascada? (CSS)</h1>
+                        <h2>Es un lenguaje fundamental de la web que controla la presentación y el 
+                            diseño visual de documentos HTML/XML (colores, fuentes, espaciado). Su 
+                            nombre "cascada" describe cómo el navegador decide qué estilos aplicar 
+                            cuando hay conflictos entre varias reglas, priorizando los más específicos 
+                            o los que vienen "de arriba" en una jerarquía, lo que permite organizar 
+                            y jerarquizar los estilos para crear páginas web visualmente atractivas 
+                            y funcionales. </h2>
+                            <time datetime="2025-12-07" pubdate>Publicado 2025-12-07
+                            </time>
+                </header>
+                <figure>
+                    <img src="/src/assets/image_1.png">
+                </figure>
+                <figcaption>
+                    Estilo cascada
+                </figcaption>
+                <footer>
+                    <p>Comentarios (0)</p>
+                </footer>
+            </article>
+        </section>
+        <aside id="columna">
+            <blockquote>Mensaje número uno</blockquote>
+            <blockquote>Mensaje número dos</blockquote>
+        </aside>
+        <section>
+            <article>
+                <header>
+                    <hgroup>
+                        <h1>¿Qué es una regla de estilo? </h1>
+                        <h2>Es una instrucción en CSS que indica cómo se debe mostrar un elemento HTML.
+                            Está compuesta por un selector, que es el elemnento al que se aplica, como por
+                            ejemplo: p, .clase, #id. Además contiene una declaración, que es un conjunto
+                                de propiedades y valores, como por ejemplo: color: blue;, font-size: 16px;.
+                        </h2>
+                            <time datetime="2025-12-07" pubdate>Publicado 2025-12-07
+                            </time>
+                </header>
+                <figure>
+                    <img src="src/assets/image_2.png">
+                </figure>
+                <figcaption>
+                    Regla de estilo
+                </figcaption>
+                <footer>
+                    <p>Comentarios (0)</p>
+                </footer>
+            </article>
+        </section>
+        <aside id="columna">
+            <blockquote>Mensaje número uno</blockquote>
+            <blockquote>Mensaje número dos</blockquote>
+        </aside>
+        <section>
+            <article>
+                <header>
+                    <hgroup>
+                        <h1>¿Qué es un selector?</h1>
+                        <h2>Es la parte inicial de una regla de estilo que indica qué elementos HTML 
+                            serán afectados por las propiedades definidas. Funciona como un “puntero” 
+                            que conecta el contenido (HTML) con la presentación (CSS).
+                        </h2>
+                            <time datetime="2025-12-07" pubdate>Publicado 2025-12-07
+                            </time>
+                </header>
+                <figure>
+                    <img src="/src/assets/image_3.png">
+                </figure>
+                <figcaption>
+                    Selector
+                </figcaption>
+                <footer>
+                    <p>Comentarios (0)</p>
+                </footer>
+            </article>
+        </section>
+        <aside id="columna">
+            <blockquote>Mensaje número uno</blockquote>
+            <blockquote>Mensaje número dos</blockquote>
+        </aside>
+        <section>
+            <article>
+                <header>
+                    <hgroup>
+                        <h1>¿Qué tipos de selectores hay?</h1>
+                        <h2>En CSS existen varios tipos de selectores que permiten aplicar estilos 
+                            a elementos HTML con distinta precisión: de ID, de clase, de tipo o 
+                            estado, de atributo, universales, combinados, pseudo-clases y 
+                            pseudo-elementos.
+                        </h2>
+                            <time datetime="2025-12-07" pubdate>Publicado 2025-12-07
+                            </time>
+                </header>
+                <figure>
+                    <img src="/src/assets/image_4.png">
+                </figure>
+                <figcaption>
+                    Selectores
+                </figcaption>
+                <footer>
+                    <p>Comentarios (0)</p>
+                </footer>
+            </article>
+        </section>
+        <aside id="columna">
+            <blockquote>Mensaje número uno</blockquote>
+            <blockquote>Mensaje número dos</blockquote>
+        </aside>
+        <section>
+            <article>
+                <header>
+                    <hgroup>
+                        <h1>Propiedades y valores de las reglas de estilo (CSS) <br> según el selector</h1>
+                        <h2 id="list">*<br></h2>
+                            <h3>margin: 0px<br>
+                            padding: 0px<br>
+                            align-items: center<br></h3>
+                            <h2 id="list">body<br></h2>
+                            <h3>text-align: center<br>
+                            h1<br>
+                            font: bold 19px verdana, sans-serif<br>
+                            padding: 5px<br>
+                            text-align: center<br></h3>
+                            <h2 id="list">h2<br></h2>
+                            <h3>font: bold 19px verdana, sans-serif<br>
+                            padding: 15px<br>
+                            text-align: center<br>
+                            margin: 10px<br></h3>
+                            <h2 id="list">header, section, footer, aside, nav, figcaption, hgroup<br></h2>
+                            <h3>display: block<br>
+                            height: 100%<br>
+                            text-align: center<br>
+                            background-color: #dae2f5<br>
+                            margin-bottom: 10px<br></h3>
+                            <h2 id="list">figure<br></h2>
+                            <h3>text-align: center<br>
+                            margin: 0 auto<br>
+                            max-width: 100%<br>
+                            height: auto<br></h3>
+                            <h2 id="list">figure img<br></h2>
+                            <h3>display: block<br>
+                            max-width: 100%<br>
+                            height: auto<br>
+                            margin: 0 auto<br>
+                            margin-bottom: 15px<br></h3>
+                            <h2 id="list">figcaption<br></h2>
+                            <h3>font: italic 14px verdana, sans-serif<br></h3>
+                            <h2 id="list">section<br></h2>
+                            <h3>float: left<br>
+                            width: 660px<br>
+                            height: auto<br>
+                            margin: 20px<br>
+                            margin-bottom: 20px<br></h3>
+                            <h2 id="list">#group<br></h2>
+                            <h3>width: 960px<br>
+                            margin: 15px auto<br>
+                            text-align: left<br>
+                            border: 1px solid #000<br></h3>
+                            <h2 id="list">#cabecera<br></h2>
+                            <h3>background: #FFFBB9<br>
+                            border: 1px solid #999999<br>
+                            padding: 20px<br></h3>
+                            <h2 id="list">#menu<br></h2>
+                            <h3>background: #4e749c<br>
+                            padding: 5px 15px<br></h3>
+                            <h2 id="list">#menu li<br></h2>
+                            <h3>display: inline-block<br>
+                            list-style: none<br>
+                            padding: 5px<br>
+                            font: bold 14px verdana, sans-serif<br></h3>
+                            <h2 id="list">#columna<br></h2>
+                            <h3>float: right<br>
+                            width: 220px<br>
+                            margin: 20px 0px<br>
+                            padding: 20px<br>
+                            background: #4e749c<br></h3>
+                            <h2 id="list">#pie<br></h2>
+                            <h3>clear: both<br>
+                            text-align: center<br>
+                            padding: 30px<br>
+                            border-top: 2px solid #999999<br></h3>
+                            <h2 id="list">article<br></h2>
+                            <h3>display: block<br>
+                            width: 618px<br>
+                            height: auto<br>
+                            background-color: #dae2f5<br>
+                            padding: 20px<br>
+                            border: 2px solid #999999<br></h3>
+                            <h2 id="list">article footer<br></h2>
+                            <h3>text-align: right<br></h3>
+                            <h2 id="list">time<br></h2>
+                            <h3>color: #999999<br></h3>
+                            <time datetime="2025-12-07" pubdate>Publicado 2025-12-07
+                            </time>
+                </header>
+                <figure>
+                    <img src="/src/assets/image_5.png">
+                </figure>
+                <figcaption>
+                    Código CSS
+                </figcaption>
+                <footer>
+                    <p>Comentarios (0)</p>
+                </footer>
+            </article>
+        </section>
+        <aside id="columna">
+            <blockquote>Mensaje número uno</blockquote>
+            <blockquote>Mensaje número dos</blockquote>
+        </aside>
+        <footer id="pie">
+            Adrian Mendoza (3134547) - SENA &copy; 2025
+        </footer>
+    </div>
+
+    <script src="src/js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    align-items: center;
+}
+
+body{
+    text-align: center;
+}
+
+#menu{
+    position: absolute;
+    top: 48px;
+    left: 196px;
+    margin: 0 auto;
+    width: 930px;
+    text-align: center;
+    background: #4e749c;
+    padding: 10px 15px;
+    z-index: 1000;
+}
+
+#menu.fixed{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 163px;
+    height: 100%;
+    border: #000 solid 1px;
+    border-radius: 2px;
+}
+
+#menu.fixed li{
+    display: block;
+    margin: 45px 0px;
+}
+
+#menu li{
+    display: inline-block;
+    list-style: none;
+    margin: 5px;
+    padding: 5px;
+    font: bold 14px verdana, sans-serif;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#menu li:hover{
+    background: #dae2f5;
+}
+
+#menu-sentinel {
+    position: absolute;
+    height: 120px;
+    top: 1;
+    width: 100%;
+}
+
+h1#title{
+    font: bold 19px verdana, sans-serif;
+    padding: 5px;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+h1{
+    font: bold 19px verdana, sans-serif;
+    padding: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2{
+    font: bold 19px verdana, sans-serif;
+    padding: 15px;
+    text-align: center;
+    margin: 10px;
+}
+
+h3{
+    font: bold 16px verdana, sans-serif;
+    padding-left: 25px;
+    text-align: left;
+}
+
+header, section, footer, aside, figcaption, hgroup{
+    display: block;
+    height: 100%;
+    text-align: center;
+    background-color: #dae2f5;
+    margin-bottom: 5px;
+}
+
+#list{
+    font: bold 18px verdana, sans-serif;;
+    text-align: left;
+}
+
+figure{
+    text-align: center;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+figure img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+
+figcaption{
+    font: italic 14px verdana, sans-serif;
+}
+
+section{
+    float: left;
+    width: 660px;
+    height: auto;
+    margin: 20px;
+    margin-bottom: 20px;
+}
+
+#group{
+    width: 960px;
+    margin: 15px auto;
+    border: 1px solid #000;
+}
+
+#cabecera{
+    background: #FFFBB9;
+    border: 1px solid #999999;
+    padding: 20px;
+}
+
+#columna{
+    float: right;
+    width: 220px;
+    margin: 20px 0px;
+    padding: 20px;
+    background: #4e749c;
+}
+
+#pie{
+    clear: both;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px solid #999999;
+}
+
+article{
+    display: block;
+    width: 618px;
+    height: auto;
+    background-color: #dae2f5;
+    padding: 20px;
+    border: 2px solid #999999;
+}
+
+article footer{
+    text-align: right;
+}
+
+time{
+    color: #999999;
+}
